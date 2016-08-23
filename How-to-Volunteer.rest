@@ -1,0 +1,3 @@
+We'd love the help! All feature ideas and bugs-to-be-fixed are listed in the issues associated with this repo. Please check there for ideas on how to contribute. Thanks!
+
+Need help setting up a development environment? Check out this wiki page: `Dev Env Setup <https://github.com/pyvideo/pyvideo/wiki/Dev-Env-Setup>`_
