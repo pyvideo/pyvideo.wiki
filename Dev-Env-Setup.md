@@ -1,0 +1,1 @@
+You can find detailed instructions in the `README.rst <https://github.com/pytube/pytube/blob/master/README.rst>`_ file.
