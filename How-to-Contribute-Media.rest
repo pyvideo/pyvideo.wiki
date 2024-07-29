@@ -1,36 +1,9 @@
-`pyvideo.org`_ is simply an index of videos. each video's details are stored a json file for that particular video. 
+`pyvideo.org`_ is simply an index of videos. Each video's details are stored a JSON file for that particular video. 
 
-**all contributions of new videos files are made via a pull request to the pyvideo/data repo**. 
+**All contributions of new videos files are made via a pull request to the pyvideo/data repo**. 
 
-for details on contributing to that repo, **check the** `contributing`_ **doc** at `pyvideo/data`_. **thanks!**
+For details on contributing to that repo, **check the** `CONTRIBUTING`_ **doc** at `pyvideo/data`_. **Thanks!**
 
 .. _`pyvideo/data`: https://github.com/pyvideo/data
-.. _`contributing`: https://github.com/pyvideo/data/blob/master/contributing.rst#contributing
+.. _`CONTRIBUTING`: https://github.com/pyvideo/data/blob/master/CONTRIBUTING.rst#contributing
 .. _`pyvideo.org`: http://pyvideo.org
-
-list of todo items
-==================
-
-use this section to identify todo action items, such as conferences that need to be added, general typos that need to be fixed, and others.
-
-- remove tags that are names and events. (currently in progress by al sweigart.)
-- add pytennessee 2020 (just one talk) https://www.youtube.com/watch?v=_xig9m72_tc
-- add pygotham2023 https://www.youtube.com/@pygotham2023
-- collect a list of all pycon youtube channels
-- add all of pydiff's videos for all of their events (none have been added) https://www.youtube.com/@pydiffcardiffspythonmeetup8939/playlists
-- add this sf python meetup video and search for other sf python meetup recordings: https://www.youtube.com/watch?v=l5yqbnrffyw
-- add pycon taiwan 2023 pycon taiwan 
-- add pycon apac 2023 https://www.youtube.com/watch?v=ytsi5g3oesg&list=plmkwb0ujwfgkywa1mki8lg58gdj_spwpg
-- add pycon apac 2022 (multiple playlists) https://www.youtube.com/@pycontaiwanvideo/playlists
-- add all bay piggies videos https://www.youtube.com/@baypiggies4690
-- add django day copenhagen 2023 https://www.youtube.com/watch?v=so5ggtzyk70&list=plepw1lzvyqwgtt_i_ilumx2fsp2jhcrox
-- add pycon namibia 2017 https://www.youtube.com/watch?v=ph8srmgq2ge&pp=ygulinb5y29uihppbsi%3d
-- add pycon nigeria 2020 https://www.youtube.com/watch?v=rxapo1oz3ta&list=ple2ljqvu0idzncvqfagg5dg_ql2nzcete
-- add pycon philippines 2024 https://www.youtube.com/watch?v=cu9jidlbnbc&list=plcbcxsuktqkdbflu2twqvb645sntedqbb
-- add pycon philippines 2023 https://www.youtube.com/watch?v=f0-ehhavv6w&list=plcbcxsuktqkblwbbxmf-kabkpktdfj50k
-- add pycon philippines 2024 https://www.youtube.com/watch?v=cu9jidlbnbc&list=plcbcxsuktqkdbflu2twqvb645sntedqbb&pp=iaqb
-- add pycon za 2019 https://www.youtube.com/watch?v=hsycd0ak1so&list=plgjwynrnnsuf3kwgafl1fzet1dyeuiqg1&pp=iaqb
-- add pycon za 2020 https://www.youtube.com/watch?v=ffr-7w6k5mw&list=plgjwynrnnsucujujtwfzmifjuc0ghgds-&pp=iaqb
-- add pycon za 2021 https://www.youtube.com/watch?v=rlpiyvvx3sg&list=plgjwynrnnsucvur20tw8z4f59osjaqpmh&pp=iaqb
-- add pycon za 2022 https://www.youtube.com/watch?v=vysgtgihvja&list=plgjwynrnnsuebntm8esg82mhjgzmrtk9c&pp=iaqb
-- add pycon za 2023 https://www.youtube.com/watch?v=9byrhwb-cqs&list=plgjwynrnnsuetv-rl_k4szugjvdxwulja&pp=iaqb
