@@ -7,3 +7,20 @@ For details on contributing to that repo, **check the** `CONTRIBUTING`_ **doc** 
 .. _`pyvideo/data`: https://github.com/pyvideo/data
 .. _`CONTRIBUTING`: https://github.com/pyvideo/data/blob/master/CONTRIBUTING.rst#contributing
 .. _`pyvideo.org`: http://pyvideo.org
+
+List of TODO Items
+==================
+
+Use this section to identify TODO action items, such as conferences that need to be added, general typos that need to be fixed, and others.
+
+- Remove tags that are names and events. (Currently in progress by Al Sweigart.)
+- Add PyTennessee 2020 (just one talk) https://www.youtube.com/watch?v=_XiG9m72_tc
+- Add PyGotham2023 https://www.youtube.com/@PyGotham2023
+- Collect a list of all PyCon YouTube channels
+- Add all of PyDiff's videos for all of their events (none have been added) https://www.youtube.com/@pydiffcardiffspythonmeetup8939/playlists
+- Add this SF Python meetup video and search for other SF Python meetup recordings: https://www.youtube.com/watch?v=L5YQbNrFfyw
+- Add PyCon Taiwan 2023 PyCon Taiwan 
+- Add PyCon APAC 2023 https://www.youtube.com/watch?v=YtSI5g3oESg&list=PLMkWB0UjwFGkyWa1mKi8Lg58Gdj_SpwPG
+- Add PyCon APAC 2022 (multiple playlists) https://www.youtube.com/@PyConTaiwanVideo/playlists
+- Add all Bay Piggies videos https://www.youtube.com/@baypiggies4690
+- Add Django Day Copenhagen 2023 https://www.youtube.com/watch?v=SO5GGTZYK70&list=PLEpW1LzVyQWgtT_i_IlUmx2FSP2jHcroX
