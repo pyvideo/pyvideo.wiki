@@ -5,5 +5,5 @@
 For details on contributing to that repo, **check the** `CONTRIBUTING`_ **doc** at `pyvideo/data`_. **Thanks!**
 
 .. _`pyvideo/data`: https://github.com/pyvideo/data
-.. _`CONTRIBUTING`: https://github.com/pyvideo/data/blob/master/CONTRIBUTING.rst#contributing
+.. _`CONTRIBUTING`: https://github.com/pyvideo/data/blob/main/CONTRIBUTING.rst#contributing
 .. _`pyvideo.org`: http://pyvideo.org
